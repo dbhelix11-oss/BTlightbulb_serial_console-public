@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+# Live Photo video companions - not committed (still carry EXIF/location
+# metadata and add little over the stripped JPEGs already in the repo)
+example_photos/*.MOV
